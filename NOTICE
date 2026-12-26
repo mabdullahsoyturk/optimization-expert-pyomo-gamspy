@@ -1,0 +1,9 @@
+Three models are derived from notebooks of the upstream repository that carry the header of Google's OR-Tools samples and are licensed
+under the Apache License, Version 2.0 (see LICENSE-APACHE), Copyright 2022 and 2023 Google LLC:
+
+- models/logic_puzzles/pizza.py, from Pizza.ipynb
+- models/ibm_ponder_this/max_army.py, from IBM_max_Army.ipynb
+- models/techniques/xij_cp.py, from Xij_cp.ipynb
+
+Changes: the CP-SAT models were rewritten as mixed-integer models in GAMSPy; max_army.py uses a smaller board.
+Everything else is derived from files under the MIT License (see LICENSE).

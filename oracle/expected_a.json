@@ -1,0 +1,553 @@
+{
+  "models/assignment/christmas_gifts.py": {
+    "source": "Gift-Christmas.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value.",
+    "expected": {
+      "objective": 24.0
+    }
+  },
+  "models/assignment/pairing.py": {
+    "source": "Pairing CP.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value.",
+    "expected": {
+      "objective": 383.0
+    }
+  },
+  "models/assignment/secret_santa.py": {
+    "source": "Secret_Santa_Circuit_Advanced_CP.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints no objective value. The groups are the ones it prints.",
+    "expected": {
+      "objective": 8333.0,
+      "objective_groups": 10378.0
+    }
+  },
+  "models/assignment/social_golfer.py": {
+    "source": "Social golfer.ipynb",
+    "kind": "published",
+    "note": "Feasibility problem with many solutions. The notebook prints a plan for seven days in which all 105 pairs meet once.",
+    "expected": {
+      "feasible": true,
+      "days": 7
+    }
+  },
+  "models/assignment/stable_marriage.py": {
+    "source": "stable_marriage_CP.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value for the ranks it prints.",
+    "expected": {
+      "objective": 40.0
+    }
+  },
+  "models/assignment/student_professor.py": {
+    "source": "StudenttoProf.ipynb",
+    "kind": "executed",
+    "note": "Ranks and capacities drawn with random seed 0. The notebook starts its limits at the student total of whichever solution the solver returns for the professors; this start is replaced by the largest such total, found with a small weight on the students.",
+    "expected": {
+      "objective_sum": 2475,
+      "objective_product": 13196,
+      "best_prof": 2238,
+      "best_student": 396,
+      "front": [
+        2238,
+        2235,
+        2231,
+        2226,
+        2218,
+        2211,
+        2201,
+        2191,
+        2178,
+        2164,
+        2151,
+        2135,
+        2119,
+        2104,
+        2085,
+        2063,
+        2037,
+        2015,
+        1986,
+        1955,
+        1926,
+        1891,
+        1849,
+        1808,
+        1755,
+        1693,
+        1627,
+        1530,
+        1393,
+        1233
+      ]
+    }
+  },
+  "models/graphs/critical_nodes.py": {
+    "source": "CND-github.ipynb",
+    "kind": "executed",
+    "note": "The saved run of the notebook has a gap of 1 percent and prints no objective.",
+    "expected": {
+      "objective": 14.0
+    }
+  },
+  "models/graphs/earthquake.py": {
+    "source": "earthquake.ipynb",
+    "kind": "executed",
+    "note": "Synthetic network, because the terms of the network in the upstream repository are unclear. The notebook sets the distance of all directly connected pairs to the length of the last link. `objective_own_length` is the same code with the length of the link itself; in this instance both values are equal.",
+    "expected": {
+      "objective": 7.702000000000001,
+      "objective_own_length": 7.702000000000001
+    }
+  },
+  "models/graphs/edge_coloring.py": {
+    "source": "Edgecoloring.ipynb",
+    "kind": "executed",
+    "note": "The saved output of the notebook shows six used colors, which is also the largest node degree.",
+    "expected": {
+      "objective": 6.0
+    }
+  },
+  "models/graphs/graph_island.py": {
+    "source": "Graph-Island.ipynb",
+    "kind": "executed",
+    "note": "The links that are cut are the ones printed in the notebook (one was drawn twice). The notebook prints the same values.",
+    "expected": {
+      "objective": -6398.0,
+      "objective_cut": -6394.390625
+    }
+  },
+  "models/graphs/max_distance.py": {
+    "source": "max distance.ipynb",
+    "kind": "derived",
+    "note": "Best value over all colorings by enumeration: nodes of the same part of the graph are interchangeable, so it is enough to try every multiset of colors per part. The notebook prints the same value, found with a gap of 10 percent.",
+    "expected": {
+      "objective": 17.840489339465975
+    }
+  },
+  "models/graphs/max_independent_set.py": {
+    "source": "April Fools day max independent set.ipynb",
+    "kind": "executed",
+    "note": "The Pappus graph is bipartite, so its two halves are the maximum independent sets.",
+    "expected": {
+      "objective": 9,
+      "count": 2,
+      "next_size": 8
+    }
+  },
+  "models/graphs/pcb.py": {
+    "source": "PCB.py",
+    "kind": "executed",
+    "note": "Feasibility problem; only the status and the number of covered cells are compared.",
+    "expected": {
+      "feasible": true,
+      "cells": 180
+    }
+  },
+  "models/graphs/total_coloring.py": {
+    "source": "Totalcoloring.ipynb",
+    "kind": "published",
+    "note": "Value printed in the notebook. Its constraint is stricter than a total coloring, so 14 is not the total chromatic number.",
+    "expected": {
+      "objective": 14
+    }
+  },
+  "models/graphs/vertex_coloring.py": {
+    "source": "vertexcoloring.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value.",
+    "expected": {
+      "objective": 3.0
+    }
+  },
+  "models/graphs/wavelength_assignment.py": {
+    "source": "Routin_Wavelength_Assignment_CP.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value for the same demands.",
+    "expected": {
+      "objective": 8.0
+    }
+  },
+  "models/machine_learning/clustering.py": {
+    "source": "Clustering_Kmean_class.ipynb",
+    "kind": "derived",
+    "note": "The points are the ones printed in the notebook, which prints no objective values and uses CPLEX on the NEOS server. gurobipy did not finish the K-means model within ten minutes, so both values come from enumeration. K-means: the clusters of an optimal solution are separated by lines, and all such clusterings are tried. K-medoids: all sets of three centres are tried. rtol 1e-5: feasibility tolerance of the MIQCP.",
+    "rtol": 1e-05,
+    "expected": {
+      "objective_means": 25.077497053905855,
+      "objective_medoids": 28.33600368877
+    }
+  },
+  "models/machine_learning/kmeans.py": {
+    "source": "Kmeans_Class.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints 6130 for the second model. Solved with gurobipy and HiGHS instead of CPLEX on the NEOS server.",
+    "expected": {
+      "objective_means": 5682.814486485372,
+      "objective_exemplars": 6130.0
+    }
+  },
+  "models/machine_learning/multi_curve_regression.py": {
+    "source": "regression-multiline-V4.ipynb",
+    "kind": "executed",
+    "note": "The first 14 of 20 points drawn with random seed 0. Solved with HiGHS and gap 0.",
+    "expected": {
+      "objective": 0.10348202834700848
+    }
+  },
+  "models/machine_learning/projectile.py": {
+    "source": "projectile- GitHub-V2.ipynb",
+    "kind": "executed",
+    "note": "The random instance with ten targets of the notebook, drawn with seed 0; the notebook gets the same time, the lower bound, for its 3377 targets. Local solution of ipopt.",
+    "expected": {
+      "objective": 10.0
+    }
+  },
+  "models/machine_learning/svm_kernel_dual.py": {
+    "source": "Class_kernel_Dual_of_SVM_hard_constraint.ipynb",
+    "kind": "executed",
+    "note": "The points are the ones printed in the notebook; it prints the same offset. rtol 1e-4: the points have six decimals and ipopt stops at its default tolerance.",
+    "rtol": 0.0001,
+    "expected": {
+      "objective": 556.4795846697863,
+      "free_support_vectors": [
+        3,
+        21,
+        24,
+        37,
+        43,
+        46
+      ],
+      "offset": 9.772982427840237
+    }
+  },
+  "models/machine_learning/svm_kernel_necessity.py": {
+    "source": "EX_final_SVM_Primal_Class_Kernel_Necessity_.ipynb",
+    "kind": "executed",
+    "note": "200 points drawn with random seed 0. rtol 1e-4: accuracy of ipopt.",
+    "rtol": 0.0001,
+    "expected": {
+      "objective": 15.659631643182609,
+      "test_error": 0.15,
+      "objective_dual": 15.659634059367352
+    }
+  },
+  "models/machine_learning/svm_primal_dual.py": {
+    "source": "EXample_SVM_Primal_Dual_Classification_.ipynb, EXample_SVM_Primal_Dual_Classification_Corn_.ipynb",
+    "kind": "executed",
+    "note": "The data are the ones printed in the notebook, which also prints the same results. The saved run of the second file stops because its data file is missing. rtol 1e-4: ipopt and the port agree on the weights only to about 1e-5.",
+    "rtol": 0.0001,
+    "expected": {
+      "objective": 0.3706276674498484,
+      "weights": [
+        -0.2706607852267093,
+        0.8173114715363311
+      ],
+      "offset": -0.9088521748848319,
+      "test_error": 0.0,
+      "objective_dual": 0.3706276660673421
+    }
+  },
+  "models/routing/boat_tour.py": {
+    "source": "BoatTour.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value, 5040.",
+    "expected": {
+      "objective": 5040.0
+    }
+  },
+  "models/routing/covering_vrp.py": {
+    "source": "CCVRP_CP.ipynb, TTP_CP.ipynb",
+    "kind": "executed",
+    "note": "The TSP uses all 50 nodes. For the other variants the first 14 nodes are used, because CP-SAT does not prove the optimum of the full instance; vehicle capacities 45, 55, 40, 35, at most 5 nodes per route, distance limit 160, balance 30.",
+    "expected": {
+      "tsp": 582.0,
+      "cvrp": 434.0,
+      "covering": 374.0,
+      "covering_limited": 374.0,
+      "covering_balanced": 374.0
+    }
+  },
+  "models/routing/cvrp.py": {
+    "source": "CVRP_CP.ipynb, CP_VRP.ipynb",
+    "kind": "executed",
+    "note": "The first 14 nodes of the instance printed in the notebook are used, because CP-SAT does not prove the optimum of the full instance. Vehicle capacities 50, 45, 15, 35.",
+    "expected": {
+      "objective": 414.0
+    }
+  },
+  "models/routing/cvrp_distance_limits.py": {
+    "source": "Comparison_Distance_Exceed_of_CVRP_CP.ipynb",
+    "kind": "executed",
+    "note": "The first 12 nodes of the instance printed in the notebook are used, because CP-SAT does not prove the optimum of the full instance. Vehicle capacities 40, 45, 35, 25 and a distance limit of 100.",
+    "expected": {
+      "total_excess": 24.0,
+      "total_distance": 410.0,
+      "longest_route": 113.0,
+      "balance": 137.0
+    }
+  },
+  "models/routing/cvrp_routing_library.py": {
+    "source": "CVRP_log.ipynb",
+    "kind": "executed",
+    "note": "Local search result of the routing library (1 second limit), also printed in the notebook. The MIP proves that it is optimal.",
+    "expected": {
+      "objective": 6208
+    }
+  },
+  "models/routing/cvrptw.py": {
+    "source": "CVRPTW_CP.ipynb",
+    "kind": "executed",
+    "note": "Nodes 1 and 4 to 12 of the instance printed in the notebook are used, because CP-SAT does not prove the optimum of the full instance. Three vehicles with capacities 45, 60, 50. The time windows are drawn with seed 0.",
+    "expected": {
+      "objective": 179.0
+    }
+  },
+  "models/routing/large_tsp.py": {
+    "source": "Large_TSP_CP.ipynb",
+    "kind": "executed",
+    "note": "Random points drawn with seed 0. The tour over the 64 cell centres has many optimal solutions; the end points found by this run are stored in data/routing/large_tsp.json and are used for the second stage of the model.",
+    "expected": {
+      "cell_tour": 8000.0,
+      "path_length": 34041.0
+    }
+  },
+  "models/routing/metro_stations.py": {
+    "source": "Metro map -V3-github.ipynb",
+    "kind": "executed",
+    "note": "The random factor between 1 and 1.01 on the arc costs is replaced by 1.",
+    "expected": {
+      "objective": 2485.0
+    }
+  },
+  "models/routing/storage_routing.py": {
+    "source": "storage_routing.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 60.0,
+      "objective_ordered": 86.0,
+      "nodes_ordered": 80
+    }
+  },
+  "models/routing/time_dependent_vrp.py": {
+    "source": "TDCPVRP_V2.ipynb",
+    "kind": "executed",
+    "note": "The first ten customers and three vehicles of the notebook. For the full instance CP-SAT proves the printed value 157, which the MIP also finds but does not prove.",
+    "expected": {
+      "objective": 190.0
+    }
+  },
+  "models/routing/tsp_circuit.py": {
+    "source": "AddCircuit_Advanced_CP.ipynb",
+    "kind": "executed",
+    "note": "Random points drawn with seed 0.",
+    "expected": {
+      "objective": 2326.0,
+      "objective_graph": 6733.0
+    }
+  },
+  "models/routing/tsp_precedence.py": {
+    "source": "precedence_AddCircuit_Advanced_CP.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 7197.0
+    }
+  },
+  "models/routing/waiting_paths.py": {
+    "source": "routing_shortest_path_waiting_CP_V3.ipynb",
+    "kind": "executed",
+    "note": "Destinations as printed in the notebook, coordinates drawn with seed 0.",
+    "expected": {
+      "objective": 7521.0
+    }
+  },
+  "models/routing/wiring.py": {
+    "source": "VRP_Circuit_CP_Wiring.ipynb, VRP_Circuit_CP_Wiring_nocross.ipynb",
+    "kind": "executed",
+    "note": "The second notebook prints 3392. `objective_no_crossing` is the second notebook with its two commented-out lines that forbid crossings activated.",
+    "expected": {
+      "objective": 3433.0,
+      "objective_longer": 3392.0,
+      "objective_no_crossing": 3651.0
+    }
+  },
+  "models/scheduling/airline_two_stage.py": {
+    "source": "Airliner-twostage.ipynb",
+    "kind": "executed",
+    "note": "The notebook never passes the probabilities, seat sizes and prices of its data file to the model, so they are all 1; `objective` is that model. `objective_with_data` is the notebook with the three parameters initialised from the file.",
+    "expected": {
+      "objective": 901.0,
+      "objective_with_data": 103840.0
+    }
+  },
+  "models/scheduling/hospital_staff.py": {
+    "source": "Hospital_CP.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value, 12.",
+    "expected": {
+      "objective": 12.0
+    }
+  },
+  "models/scheduling/job_shop_idle_time.py": {
+    "source": "JobShop_CP_ORTools_Idle_time.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints 66 (optimal) and 19775 (not proven).",
+    "expected": {
+      "makespan": 66.0,
+      "objective_idle": 19775.0
+    }
+  },
+  "models/scheduling/maintenance_job_shop.py": {
+    "source": "maintenance_CP.py, data_maintenance_CP.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 42.0
+    }
+  },
+  "models/scheduling/movie_shooting.py": {
+    "source": "Movie_shooting.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same values.",
+    "expected": {
+      "base": 334144.0,
+      "symmetry_breaking": 334144.0,
+      "actors_apart": 343256.0,
+      "scene_order": 336410.0,
+      "consecutive_scenes": 336410.0,
+      "max_scenes": 367185.0,
+      "max_actors": 348171.0,
+      "max_days": 336410.0,
+      "absences": 347114.0
+    }
+  },
+  "models/scheduling/multi_mode_rcpsp.py": {
+    "source": "mrcpsp.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 13.0
+    }
+  },
+  "models/scheduling/nurse_automaton.py": {
+    "source": "automation.py",
+    "kind": "executed",
+    "note": "Feasibility problem; many rosters are feasible, so only the status is compared.",
+    "expected": {
+      "feasible": true
+    }
+  },
+  "models/scheduling/project_schedule.py": {
+    "source": "Project-Class-module-github.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints the same value, 838.",
+    "expected": {
+      "objective": 838.0
+    }
+  },
+  "models/scheduling/project_schedule_moo.py": {
+    "source": "Project-Class-module-github-MOO.ipynb",
+    "kind": "executed",
+    "note": "The largest limit depends on which optimal solution the first solve returns; it is fixed at 1543, the value printed in the notebook. The printed maximum loads are the same.",
+    "expected": {
+      "min_maxload": 29.0,
+      "min_weighted_time": 838.0,
+      "front": [
+        76.0,
+        62.0,
+        58.0,
+        55.0,
+        51.0,
+        49.0,
+        47.0,
+        44.0,
+        43.0,
+        41.0,
+        39.0,
+        38.0,
+        37.0,
+        35.0,
+        34.0,
+        33.0,
+        32.0,
+        31.0,
+        31.0,
+        30.0,
+        29.0
+      ]
+    }
+  },
+  "models/scheduling/rcpsp.py": {
+    "source": "RCPSP_Cummulative_CP.ipynb",
+    "kind": "executed",
+    "note": "The first 20 tasks and the end of the project; tasks without a remaining successor are followed by the end. For all 32 tasks CP-SAT proves the optimum 62, which CPLEX does not prove for the MIP within ten minutes.",
+    "expected": {
+      "objective": 37.0
+    }
+  },
+  "models/scheduling/shift_scheduling.py": {
+    "source": "shift_scheduling_CP.ipynb",
+    "kind": "published",
+    "note": "The notebook prints 38 as the best solution after 10 seconds with a bound of 17. The same model run here for 900 seconds ends with the same solution and bound. CPLEX proves in the port that 38 is optimal.",
+    "expected": {
+      "objective": 38
+    }
+  },
+  "models/scheduling/team_meeting.py": {
+    "source": "TeamMeeting.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 3.0
+    }
+  },
+  "models/supply_chain/bilevel.py": {
+    "source": "bilevel-github-single-bilevel-multi-EX2.ipynb",
+    "kind": "executed",
+    "note": "The notebook prints -12 for the condition with the wrong sign. `objective_correct_sign` is the same notebook with the sign of the objective gradient in the stationarity condition changed. Both are local solutions of ipopt; -2 is also what follows by hand, because the lower level gives y = 3 - x for x >= 2.",
+    "expected": {
+      "objective": -12.0,
+      "objective_correct_sign": -2.0
+    }
+  },
+  "models/supply_chain/covering_tour.py": {
+    "source": "CSP-git-V1.ipynb",
+    "kind": "executed",
+    "note": "The points are the ones printed in the notebook. The saved run has a gap of 5 percent and prints no objective.",
+    "expected": {
+      "objective": 3.8097461760879168
+    }
+  },
+  "models/supply_chain/farmer.py": {
+    "source": "Farmer_CP_V1.ipynb",
+    "kind": "executed",
+    "note": "Feasibility problem. The solution is not unique (CP-SAT and the port return different ones), so only its size is compared.",
+    "expected": {
+      "feasible": true,
+      "count": 42,
+      "area": 400
+    }
+  },
+  "models/supply_chain/gerrymandering.py": {
+    "source": "Final_Gerrymandering_CP.ipynb",
+    "kind": "executed",
+    "note": "Feasibility problem with many solutions.",
+    "expected": {
+      "feasible": true,
+      "regions_won": 3,
+      "region_sizes": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  "models/supply_chain/yield_selection.py": {
+    "source": "yield.ipynb",
+    "kind": "executed",
+    "note": "Values drawn with random seed 0. The notebook reaches 100 with other values.",
+    "expected": {
+      "objective": 100.0
+    }
+  }
+}
